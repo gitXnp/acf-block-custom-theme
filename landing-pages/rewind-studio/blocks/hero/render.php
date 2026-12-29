@@ -210,7 +210,7 @@ $anchor = !empty($block['anchor'])
 
                 <?php if ($description) : ?>
 
-                    <p class="rs-text-animate">
+                    <p class="rs-text-animate rs-text">
                         <?php echo nl2br(esc_html($description)); ?>
                     </p>
 
