@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "customTemplates": [
+    {
+      "name": "single-project",
+      "postTypes": [
+        "project"
+      ],
+      "title": "Single Project"
+    },
+    {
+      "name": "rewind-studio",
+      "title": "Rewind Studio",
+      "postTypes": [
+        "page"
+      ]
+    }
+  ],
+  "templateParts": [
+    {
+      "area": "header",
+      "name": "rewind-studio-header",
+      "title": "Rewind Studio Header"
+    },
+    {
+      "area": "footer",
+      "name": "rewind-studio-footer",
+      "title": "Rewind Studio Footer"
+    }
+  ]
+}
