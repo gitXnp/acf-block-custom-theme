@@ -1,0 +1,15 @@
+{
+  "apiVersion": 2,
+  "name": "acf/rewind-ui-component",
+  "title": "Rewind UI Component",
+  "description": "Reusable CTA, arrow, include tag or objective label.",
+  "category": "rewind-studio",
+  "icon": "button",
+  "keywords": ["button", "arrow", "tag", "objective"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php",
+    "blockVersion": 2
+  },
+  "supports": { "align": false, "anchor": false, "customClassName": false }
+}

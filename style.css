@@ -1,0 +1,12 @@
+/*
+Theme Name: NP System
+Description: Modular block child theme for independent landing pages.
+Author: Nitish Pandit
+Template: ipsum
+Version: 1.1.0
+Text Domain: np-system
+*/
+
+/* Shared utilities only. Keep brand styles inside landing-pages/. */
+*, *::before, *::after { box-sizing: border-box; }
+.np-container { width: 100%; margin-inline: auto; }

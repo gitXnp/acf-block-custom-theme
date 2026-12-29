@@ -1,0 +1,124 @@
+/* Rewind Studio UI components. Imported by the module stylesheet. */
+.rs-ui {
+  --rs-ui-bg: #fff;
+  --rs-ui-fg: #080808;
+  --rs-ui-border: #080808;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  color: var(--rs-ui-fg);
+  background: var(--rs-ui-bg);
+  border: 1px solid var(--rs-ui-border);
+  border-radius: 100vmax;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  vertical-align: middle;
+  transition:
+    background-color 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+.rs-ui--dark {
+  --rs-ui-bg: #080808;
+  --rs-ui-fg: #fff;
+  --rs-ui-border: #080808;
+}
+/* Override the existing header/footer link rules without global !important. */
+.lp-rewind-studio a.rs-ui,
+.rewind-header a.rs-ui,
+.rewind-footer a.rs-ui,
+a.rs-ui {
+  color: var(--rs-ui-fg);
+  text-decoration: none;
+}
+.rs-ui:is(a, button) {
+  cursor: pointer;
+}
+.rs-ui:is(a, button):focus-visible {
+  outline: 2px solid #527ca8;
+  outline-offset: 4px;
+}
+.rs-ui__label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rs-ui__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+.rs-ui__icon svg {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  transition: transform 0.25s ease;
+}
+.rs-ui--button {
+  padding: 0.3125rem;
+  padding-inline-start: 1.75rem;
+  min-height: 3.75rem;
+  justify-content: space-between;
+  font-size: 1.125rem;
+  gap: 1rem;
+}
+.rs-ui--button .rs-ui__icon {
+  width: 3.625rem;
+  height: 3.625rem;
+  border-radius: 50%;
+  color: var(--rs-ui-bg);
+  background: var(--rs-ui-fg);
+}
+.rs-ui--arrow {
+  width: 4.75rem;
+  min-height: 3.25rem;
+  padding: 0.75rem;
+}
+.rs-ui--include {
+  padding: 0.875rem 1.25rem;
+  font-size: 0.9375rem;
+}
+.rs-ui--include.rs-ui--light {
+  --rs-ui-border: #d6d6d6;
+  box-shadow: inset 0 0 0 1px #eee;
+}
+.rs-ui--objective {
+  padding: 1.125rem 1.5rem;
+  border-radius: 0.25rem;
+  font-weight: 400;
+  font-size: 1.0625rem;
+}
+@media (hover: hover) {
+  .rs-ui--button:is(a, button):hover .rs-ui__icon svg {
+    transform: translate(2px, -2px);
+  }
+  .rs-ui--arrow:is(a, button):hover .rs-ui__icon svg {
+    transform: scale(1.15);
+  }
+}
+@media (max-width: 480px) {
+  .rs-ui--button {
+    font-size: 1rem;
+    padding-inline-start: 1.125rem;
+  }
+  .rs-ui--button {
+    min-height: 3rem;
+  }
+  .rs-ui--button .rs-ui__icon {
+    width: 2rem;
+    height: 2rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rs-ui,
+  .rs-ui__icon svg {
+    transition: none;
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "key": "group_rewind_ui_component",
+  "title": "Rewind Studio \u2013 UI Component",
+  "fields": [
+    {
+      "key": "field_rewind_ui_type",
+      "label": "Component",
+      "name": "rs_ui_type",
+      "type": "select",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "choices": {
+        "button": "Button",
+        "arrow": "Arrow",
+        "include": "Include",
+        "objective": "Objective"
+      },
+      "default_value": "button",
+      "return_format": "value",
+      "multiple": 0,
+      "allow_null": 0,
+      "ui": 0
+    },
+    {
+      "key": "field_rewind_ui_variant",
+      "label": "Appearance",
+      "name": "rs_ui_variant",
+      "type": "button_group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "choices": {
+        "light": "Light",
+        "dark": "Dark"
+      },
+      "default_value": "light",
+      "return_format": "value",
+      "layout": "horizontal",
+      "allow_null": 0
+    },
+    {
+      "key": "field_rewind_ui_label",
+      "label": "Label / accessible name",
+      "name": "rs_ui_label",
+      "type": "text",
+      "instructions": "For an arrow, enter a descriptive accessible name, such as View project.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "Enter the label"
+    },
+    {
+      "key": "field_rewind_ui_link",
+      "label": "Destination",
+      "name": "rs_ui_link",
+      "type": "link",
+      "instructions": "Required for navigation. Without a link the preview is non-interactive.",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_rewind_ui_type",
+            "operator": "==",
+            "value": "button"
+          }
+        ],
+        [
+          {
+            "field": "field_rewind_ui_type",
+            "operator": "==",
+            "value": "arrow"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "array"
+    },
+    {
+      "key": "field_rewind_ui_direction",
+      "label": "Arrow direction",
+      "name": "rs_ui_direction",
+      "type": "button_group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_rewind_ui_type",
+            "operator": "==",
+            "value": "arrow"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "choices": {
+        "right": "Right",
+        "left": "Left"
+      },
+      "default_value": "right",
+      "return_format": "value",
+      "layout": "horizontal",
+      "allow_null": 0
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "acf/rewind-ui-component"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0,
+  "modified": 1798358967
+}
