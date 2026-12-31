@@ -1,0 +1,20 @@
+.np-statistic {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.np-statistic__value {
+  font-size: var(--np-statistic-value-size, clamp(1.5rem, 2vw, 2rem));
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.np-statistic__label {
+  font-size: var(--np-statistic-label-size, 0.875rem);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--np-statistic-label-color, #777);
+}

@@ -1,0 +1,19 @@
+{
+  "name": "acf/rewind-about",
+  "title": "Rewind - About",
+  "description": "About section for Rewind Studio.",
+  "category": "rewind-studio",
+  "icon": "editor-alignleft",
+  "keywords": ["rewind", "about", "studio"],
+  "style": "file:./style.css",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "html": false,
+    "multiple": false
+  }
+}

@@ -90,10 +90,11 @@ a.rs-ui {
   box-shadow: inset 0 0 0 1px #eee;
 }
 .rs-ui--objective {
-  padding: 1.125rem 1.5rem;
-  border-radius: 0.25rem;
-  font-weight: 400;
-  font-size: 1.0625rem;
+  padding: 13px 18px;
+  border: 1px solid #ececec;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.4;
 }
 @media (hover: hover) {
   .rs-ui--button:is(a, button):hover .rs-ui__icon svg {

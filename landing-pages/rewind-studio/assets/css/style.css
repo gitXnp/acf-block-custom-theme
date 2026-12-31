@@ -9,8 +9,9 @@
   --rs-blue: #34596e;
   --rs-white: #fff;
   --rs-border: #e6e6e6;
-  --rs-gutter: clamp(1rem, 3.5vw, 3.5rem);
-  --rs-max: 1440px;
+  --rs-inline-gutter: clamp(1rem, 3.5vw, 3.5rem);
+  --rs-block-gutter: clamp(2rem, 6vw, 6rem);
+  --rs-max: 1920px;
 
   --rs-font-family: "Inter", sans-serif;
 
@@ -47,7 +48,7 @@
 }
 .rewind-header,
 .rewind-footer {
-  padding-inline: var(--rs-gutter);
+  padding-inline: var(--rs-inline-gutter);
   color: var(--rs-white);
   overflow: hidden;
 }
@@ -135,7 +136,7 @@
   outline-offset: 4px;
 }
 .rewind-footer {
-  padding-block: clamp(3rem, 8vw, 7rem) 1.5rem;
+  padding-top: var(--rs-block-gutter);
   background-image: url("http://localhost/wpnew/wp-content/uploads/2026/12/Futuristic-Global-Data-Map-1.png");
   background-position: center;
   background-size: cover;
@@ -179,7 +180,7 @@
   width: 100%;
   box-sizing: border-box;
   margin: 0;
-  margin-bottom: -4%;
+  margin-bottom: -2%;
   white-space: nowrap;
   overflow: hidden; /* letters rise from behind this edge */
   font-size: 16vw; /* fallback before JS runs */

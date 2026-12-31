@@ -11,7 +11,7 @@
   overflow: hidden;
   background-color: #34596e;
   color: #fff;
-  padding-inline: var(--rs-gutter);
+  padding-inline: var(--rs-inline-gutter);
 }
 
 /* Background */
